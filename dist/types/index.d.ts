@@ -8,7 +8,7 @@
 *
 * Copyright 2026, Dynamsoft Corporation
 * Author: Dynamsoft Support Team
-* Version: 19.5
+* Version: 19.5.1
 */
 import Dynamsoft from "./Dynamsoft";
 export default Dynamsoft;
